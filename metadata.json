@@ -1,0 +1,7 @@
+{
+  "name": "Customizable 3D Brand Experience",
+  "description": "Create your own immersive 3D ad. Upload a product image, a logo, and a slogan, and use your camera to explore the scene with a motion parallax effect.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
